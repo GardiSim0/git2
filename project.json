@@ -1,6 +1,6 @@
 {
-  "name": "GIT2",
-  "projectId": "a7e34fd3-b4de-4f82-bd1e-94fed1438795",
+  "name": "git4",
+  "projectId": "2459558a-9489-4d50-89a1-882ef665fc73",
   "description": "Blank Process",
   "main": "Main.xaml",
   "dependencies": {
@@ -45,7 +45,7 @@
   "entryPoints": [
     {
       "filePath": "Main.xaml",
-      "uniqueId": "3c4652b5-50f3-4bff-90e1-0965e35ff5a2",
+      "uniqueId": "1615e3ec-0b55-4439-86ad-d38ced9583a8",
       "input": [],
       "output": []
     }
